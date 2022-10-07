@@ -1,0 +1,5 @@
+I use Taskwarrior to manage my tasks.
+
+![Oct07::144628](https://user-images.githubusercontent.com/50887322/194664929-983f6b36-48df-4ce7-892d-0a1eff620a78.png)
+
+I also use Timewarrior to track time that I spend working on stuff. I set up a Taskwarrior hook so that whenever I mark a task as started or stopped, it updates Timewarrior accordingly.
