@@ -1,6 +1,11 @@
 I use Taskwarrior to manage my tasks.
 
+Currently, I used Taskwarrior-tui as a frontend for Taskwarrior:
 {{https://user-images.githubusercontent.com/50887322/194665630-c7fdc5ed-680c-4ba0-9c2b-5c6d09bc4f68.png|Taskwarrior}}
+
+However, there's a lot about taskwarrior-tui that I'm not a fan of. I sort all of my tasks into groups, which are then subdivided into projects. Taskwarrior-tui doesn't let me visualize my tags and my projects so I have no idea wtf is going on and I lose track of tasks a lot of the time. Therefore I'm building my own frontend to Taskwarrior that is integrated with my dashboard.
+
+![image](https://user-images.githubusercontent.com/50887322/194668262-3de64917-fa0b-4447-aaa4-85e01d2959fa.png)
 
 I also use Timewarrior to track time that I spend working on stuff. I set up a Taskwarrior hook so that whenever I mark a task as started or stopped, it updates Timewarrior accordingly. Then I can use Timewarrior to get a visual representation of how I spend my time:
 
