@@ -1,0 +1,1 @@
+I manage my finances with [Ledger](https://www.ledger-cli.org/). It's a command-line accounting system.
