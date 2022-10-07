@@ -4,6 +4,4 @@ When I get really into something, I get **really** into something. (Usually that
 I set up cron jobs to run every so often that remind me to drink water, eat, and check my posture.
 
 ### Timewarrior reminders
-`if minute == 0 or minute == 30 and hours worked > 3 then`
-`    send reminder to take a break`
-`end`
+A healthy work duration for me is around 3-4 hours. Past that I should really take a break.
