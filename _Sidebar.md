@@ -1,1 +1,1 @@
-sidebar?
+[Installation](Installation)
