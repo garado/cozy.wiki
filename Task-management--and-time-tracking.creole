@@ -4,4 +4,4 @@ I use Taskwarrior to manage my tasks.
 
 I also use Timewarrior to track time that I spend working on stuff. I set up a Taskwarrior hook so that whenever I mark a task as started or stopped, it updates Timewarrior accordingly. Then I can use Timewarrior to get a visual representation of how I spend my time:
 
-![Oct07::145115](https://user-images.githubusercontent.com/50887322/194667284-211a0160-78e2-4d38-812b-b3f314c5a387.png)
+{{https://user-images.githubusercontent.com/50887322/194667284-211a0160-78e2-4d38-812b-b3f314c5a387.png}}
