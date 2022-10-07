@@ -4,4 +4,4 @@ I use [Pixela](https://pixe.la/) to manage my habits. It's a habit-tracking syst
 
 I can navigate through the habit list with the keyboard. Clicking or pressing enter on a day toggles the completion status for that habit for that day. It makes an API call to Pixela and updates the habit accordingly.
 
-As a bonus, there's an iOS app for Pixela so I can update my habits anywhere.
+As a bonus, there's an iOS app for Pixela so I can update my habits anywhere. A cronjob on my laptop fetches and caches habit data from Pixela a few times every day to keep my dashboard synced.
