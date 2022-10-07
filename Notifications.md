@@ -6,4 +6,4 @@ I set up cron jobs to run every so often that remind me to drink water, eat, and
 ### Timewarrior reminders
 A healthy work session for me is around 3-4 hours. Past that I should take a break. If my system detects that 3 hours have gone by in a Timewarrior session, it tells me how long I've been working and suggests that I take a break. It also re-notifies me every half hour after that.
 
-This is why I think Linux is so cool. I have complete control of my system and I can use it to help me take care of myself and make my life better.
+This is why I think Linux is so cool - I can do anything with it, and I've turned it into a tool to help me take care of myself.
