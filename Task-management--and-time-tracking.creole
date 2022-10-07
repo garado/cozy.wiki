@@ -3,7 +3,7 @@ I use [[Taskwarrior|https://github.com/GothenburgBitFactory/taskwarrior]] to man
 Currently I use [[taskwarrior-tui|https://github.com/kdheepak/taskwarrior-tui]] as a frontend for Taskwarrior:
 {{https://user-images.githubusercontent.com/50887322/194665630-c7fdc5ed-680c-4ba0-9c2b-5c6d09bc4f68.png|Taskwarrior}}
 
-However, there's a lot about taskwarrior-tui that I'm not a fan of. I sort all of my tasks into groups (tags), which are then subdivided into projects. My biggest gripe with taskwarrior-tui is that it doesn't let me visualize my tags and projects very easily so I have no idea wtf is going on and I lose track of tasks a lot of the time. Therefore I'm building my own frontend to Taskwarrior (integrated with my dashboard, of course) that does exactly what I want.
+However, there's a lot about taskwarrior-tui that I'm not a fan of. I sort all of my tasks into groups (tags), which are then subdivided into projects. My biggest gripe with taskwarrior-tui is that it doesn't let me visualize my tags and projects very easily so I have no idea wtf is going on and I lose track of tasks a lot of the time. Therefore I'm building my own frontend to Taskwarrior (integrated with my dashboard, of course) that does exactly what I want. It's very wip but it's almost ready to daily drive.
 
 {{https://user-images.githubusercontent.com/50887322/194668262-3de64917-fa0b-4447-aaa4-85e01d2959fa.png}}
 
