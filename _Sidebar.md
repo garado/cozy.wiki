@@ -1,4 +1,2 @@
-[Installation](Installation)
-Usage
-* asdf
-* asdf
+* [Home](Home)
+* [Installation](Installation)
