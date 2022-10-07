@@ -2,5 +2,9 @@ I manage my finances with [Ledger](https://www.ledger-cli.org/), a command-line 
 
 I am by all means a terminal dweller, but I prefer to have a visual rather than textual overview of my finances. So I integrated my dashboard with ledger to achieve exactly that.
 
-![Oct07::143824](https://user-images.githubusercontent.com/50887322/194662120-468e8270-5ba7-495e-a1da-7e6d5dc571b9.png)
+A small graph on my main dashboard page:
 ![Oct07::143946](https://user-images.githubusercontent.com/50887322/194662556-8c342f93-b6a2-47d0-82a2-0943407844a2.png)
+
+And a whole (unfinished) tab for more information at a glance:
+![Oct07::143824](https://user-images.githubusercontent.com/50887322/194662120-468e8270-5ba7-495e-a1da-7e6d5dc571b9.png)
+
