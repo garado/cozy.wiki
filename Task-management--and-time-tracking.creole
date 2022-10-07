@@ -2,4 +2,6 @@ I use Taskwarrior to manage my tasks.
 
 {{https://user-images.githubusercontent.com/50887322/194665630-c7fdc5ed-680c-4ba0-9c2b-5c6d09bc4f68.png|Taskwarrior}}
 
-I also use Timewarrior to track time that I spend working on stuff. I set up a Taskwarrior hook so that whenever I mark a task as started or stopped, it updates Timewarrior accordingly.
+I also use Timewarrior to track time that I spend working on stuff. I set up a Taskwarrior hook so that whenever I mark a task as started or stopped, it updates Timewarrior accordingly. Then I can use Timewarrior to get a visual representation of how I spend my time:
+
+![Oct07::145115](https://user-images.githubusercontent.com/50887322/194667284-211a0160-78e2-4d38-812b-b3f314c5a387.png)
