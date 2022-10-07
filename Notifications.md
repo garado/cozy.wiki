@@ -9,6 +9,4 @@ A healthy work session for me is around 3-4 hours. Past that I should take a bre
 ### Habit reminders
 As a bonus I also added notifications to encourage me to complete some of my habits like journaling and updating my [ledger](Ledger). These fire every so often with a cron job. If it detects that the habit has not been completed yet, it triggers a little pop up that gives me the option to quick-open my journal/ledger files or ignore the notification. If I ignore it, it gets mad at me.
 
-https://user-images.githubusercontent.com/50887322/194676245-47bfa26d-4f76-4917-9ad3-a1710b4630b8.mp4
-
 This is why I think Linux is so cool - I can do anything with it, and I've turned it into a tool to make my life better.
