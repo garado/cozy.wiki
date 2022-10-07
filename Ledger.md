@@ -7,4 +7,3 @@ A small graph on my main dashboard page:
 
 And a whole (unfinished) tab for more information at a glance:
 ![Oct07::143824](https://user-images.githubusercontent.com/50887322/194662120-468e8270-5ba7-495e-a1da-7e6d5dc571b9.png)
-
