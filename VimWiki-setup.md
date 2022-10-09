@@ -119,6 +119,12 @@ pages:
     - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
 </code></pre>
 
+
+After you've pushed this, go to `Settings -> Pages` in your Gitlab project page. It should give you a shiny new link to your shiny new website. (Note: if you just see a page about setting up a new `.yml` file, just wait a few minutes - it takes a bit for Gitlab to register that you've added a new `.gitlab-ci.yml`)
+
+## Finishing touches
+Now all you need to do is edit `config.toml`
+
 # Extras
 Set up an alias to push changes to Gitlab.
 <pre><code># 'upw' = upload wiki
