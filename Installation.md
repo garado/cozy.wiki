@@ -3,7 +3,9 @@ I'm in the process of moving install instructions here.
 <h2>🔧 Install</h2>
 <b>NOTE: This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
 
-Install dependencies (Arch/Arch-based)
+Install dependencies.
+
+For Arch/Arch-based:
 
 <pre><code>yay -S awesome-git gcalcli nerd-fonts-roboto-mono ttf-roboto picom-pijulius-git
 pacman -S playerctl rofi scrot pamixer brightnessctl upower task timew ledger mpg123
