@@ -13,11 +13,11 @@ Create a new Hugo site within the folder.
 hugo new site .
 </code></pre>
 
-Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/).
+Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/). Make sure you update `Wiki/config.toml` with your theme name.
 
 # Set up VimWiki
 ## Basic config
-All of your wiki content will reside in the `Wiki/content` directory. This directory should have been autocreated after running `hugo new site`.
+All of your wiki content will reside in the `Wiki/content` directory.
 
 ## Getting fancy
 ### Fancy page headers
@@ -73,7 +73,9 @@ git push -u origin main
 ## Gitlab CI
 This part makes it so that every time you push your content, the site automatically updates.
 
-Create the file `Wiki/.gitlab-ci.yml`, then put this in there.
+Create the file `Wiki/.gitlab-ci.yml`, then put this in there. **Make sure you update this with your chosen theme.** 
+
+(I got this from the Internet, but I can't remember where...)
 <pre><code>image: registry.gitlab.com/pages/hugo/hugo_extended:latest
 
 # Set this if you intend to use Git submodules
