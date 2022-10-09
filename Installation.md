@@ -3,7 +3,7 @@ I'm in the process of moving install instructions here.
 <b>⚠️ This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
 
 <h2>🔧 Install</h2>
-Install dependencies.
+**Install dependencies**
 
 For Arch/Arch-based:
 
