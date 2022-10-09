@@ -13,7 +13,19 @@ Create a new Hugo site within the folder.
 hugo new site .
 </code></pre>
 
-Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/). Make sure you update `Wiki/config.toml` with your theme name, e.g. `theme = 'hugo-book'`.
+Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/). Make sure you update `Wiki/config.toml` with your theme name, e.g. `theme = 'hugo-book`.
+
+Hugo needs a few modifications to work properly with VimWiki.
+
+**Enable relative links:** put in `Wiki/layouts/_default/_markdown/render-link.html`
+<pre><code>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
+cd $HOME/Documents/Wiki/layouts/_default/_markdown
+touch render-link.html
+echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL }}\">{{ .Text | safeHTML }}</a>" > render-link.html
+</code></pre>
+
+**For MathJax support:** put in `Wiki/layouts/partials/docs/inject/head.html`
+<pre><code><script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script></code></pre>
 
 # Set up VimWiki
 ## Basic config
