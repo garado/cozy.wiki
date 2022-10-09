@@ -9,7 +9,7 @@ I use [Hugo](https://gohugo.io/) to automatically build a website from my notes 
 <img src=https://user-images.githubusercontent.com/50887322/194777221-1f2823fb-b9ae-4588-99f8-9fa8e1347900.jpg height="520"/>
 
 ### Live rendering
-When I'm writing notes with math formulas I like to see my changes reflected in real time.
+When I'm writing math notes using MathJax syntax I want to see my changes reflected in real time. I can start a local Hugo server for my notes website and it will watch for changes and render them automatically. Then I can just open the server in a browser and have it side by side with Vim.
 
 ### Backing up
 My notes are backed up to Gitlab and are automatically pushed using an hourly cronjob.
