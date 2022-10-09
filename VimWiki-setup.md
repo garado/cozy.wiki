@@ -20,11 +20,10 @@ Enable relative links:
 cd $HOME/Documents/Wiki/layouts/_default/_markdown
 touch render-link.html
 echo "href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}" > render-link.html
-
-# When I put the actual HTML code above in this wiki page, it keeps turning into an actual link,
-# so it doesn't copy correctly. I don't know how to escape it so I just removed the anchor tags.
-# You'll have to put them in yourself.
 </code></pre>
+
+When I put the actual HTML code above in this wiki page, it keeps turning into an actual link, so it doesn't copy correctly. I don't know how to escape it so I just removed the anchor tags. You'll have to put them in yourself.
+![image](https://user-images.githubusercontent.com/50887322/194783589-8f549213-37c6-42cc-a4e9-34b9d9910a40.png)
 
 Enable MathJax support:
 <pre><code>mkdir -p $HOME/Documents/Wiki/layouts/partials/docs/inject
