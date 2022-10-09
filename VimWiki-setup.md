@@ -10,7 +10,7 @@ Create a new Hugo site within the folder.
 <pre><code>cd $HOME/Documents/Wiki
 hugo new site .
 </code></pre>
-
+\<a\>
 Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/). Make sure you update `Wiki/config.toml` with your theme name, e.g. `theme = 'hugo-book`.
 
 Hugo needs a few modifications to work properly with VimWiki.
