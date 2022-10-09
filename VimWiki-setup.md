@@ -17,7 +17,19 @@ Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page 
 
 # Set up VimWiki
 ## Basic config
-All of your wiki content will reside in the `Wiki/content` directory.
+Follow the official [VimWiki installation instructions](https://github.com/vimwiki/vimwiki).
+
+All of your wiki content will reside in `Wiki/content`. Now we need to make a few changes to your wiki's config to reflect this. By default this should go in `.vimrc`.
+<pre><code>" Wiki settings
+let wiki = {}
+let wiki.path = '$HOME/Documents/Wiki/content'
+
+" Hugo's default index page is Wiki/content/_index.md
+let wiki.index = '_index'
+
+let wiki.ext = '.md'
+let wiki.syntax = 'markdown'
+</code></pre>
 
 ## Getting fancy
 ### Fancy page headers
