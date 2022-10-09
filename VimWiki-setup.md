@@ -10,7 +10,7 @@ Create a new Hugo site within the folder.
 <pre><code>cd $HOME/Documents/Wiki
 hugo new site .
 </code></pre>
-\<a\>
+
 Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/). Make sure you update `Wiki/config.toml` with your theme name, e.g. `theme = 'hugo-book`.
 
 Hugo needs a few modifications to work properly with VimWiki.
@@ -22,7 +22,7 @@ touch render-link.html
 echo "href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}" > render-link.html
 </code></pre>
 
-When I put the actual HTML code in the line above in this wiki page, it keeps turning into an actual link, so it doesn't copy correctly. I don't know how to escape it so I just removed the anchor tags. You'll have to put them in `render-link.html` yourself.
+When I put the actual HTML code in the line above in this wiki page, it keeps turning into an actual link, so it doesn't copy correctly. I don't know how to escape it while also keeping it in a code block so I just removed the anchor tags. You'll have to put them in `render-link.html` yourself.
 ![image](https://user-images.githubusercontent.com/50887322/194783589-8f549213-37c6-42cc-a4e9-34b9d9910a40.png)
 
 Enable MathJax support:
