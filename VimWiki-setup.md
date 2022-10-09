@@ -5,7 +5,7 @@ Here you will find instructions for setting up your own VimWiki + Hugo + Gitlab 
 This should also work for Github Pages with very minor differences.
 
 # Set up Hugo
-Create the root directory for your project. For this example we're doing `$HOME/Documents/Wiki`.
+Create the root directory for your wiki. For this example we're doing `$HOME/Documents/Wiki`.
 <pre><code>mkdir $HOME/Documents/Wiki</code></pre>
 
 Create a new Hugo site within the folder.
@@ -17,6 +17,7 @@ hugo new site .
 
 # Set up VimWiki
 ## Basic config
+All of your wiki content will reside in the `Wiki/content` directory. This directory should have been autocreated after running `hugo new site`.
 
 ## Getting fancy
 ### Fancy page headers
@@ -58,8 +59,50 @@ Once you've created your template file, add an autocommand to `.vimrc` to apply 
 
 # Set up Gitlab
 ## Hosting with Gitlab Pages
+You should read through the [Gitlab Pages documentation](https://docs.gitlab.com/ee/user/project/pages/) first.
 
-## Gitlab CI to autoupdate website
+Create a new blank project, then push your wiki directory.
+<pre><code>cd $HOME/Documents/wiki
+git init --initial-branch=main
+git remote add origin git@gitlab.com:<your_username>/wiki.git
+git add .
+git commit -m "Initial commit"
+git push -u origin main
+</code></pre>
+
+## Gitlab CI
+This part makes it so that every time you push your content, the site automatically updates.
+
+Create the file `Wiki/.gitlab-ci.yml`, then put this in there.
+<pre><code>image: registry.gitlab.com/pages/hugo/hugo_extended:latest
+
+# Set this if you intend to use Git submodules
+variables:
+  GIT_SUBMODULE_STRATEGY: recursive
+  HUGO_ENV: production
+
+default:
+  before_script:
+    - apk add --update --no-cache git go
+    - git submodule update --init --recursive
+    - hugo mod init gitlab.com/pages/hugo
+    - hugo mod get -u github.com/alex-shpak/hugo-book # UPDATE THIS WITH YOUR THEME LINK
+
+test:
+  script:
+    - hugo
+  rules:
+    - if: $CI_COMMIT_REF_NAME != $CI_DEFAULT_BRANCH
+
+pages:
+  script:
+    - hugo
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+</code></pre>
 
 # Extras
 Set up an alias to push changes to Gitlab.
