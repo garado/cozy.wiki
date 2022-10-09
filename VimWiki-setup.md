@@ -89,7 +89,7 @@ default:
     - apk add --update --no-cache git go
     - git submodule update --init --recursive
     - hugo mod init gitlab.com/pages/hugo
-    - hugo mod get -u github.com/alex-shpak/hugo-book
+    - hugo mod get -u github.com/THEME_AUTHOR/THEME_NAME
 
 test:
   script:
