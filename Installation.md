@@ -31,7 +31,7 @@ cp ~/.config/picom.conf ~/.config/picom.${USER}.conf</code></pre>
 
 Copy <code>misc/on-add-update-dash</code> and <code>misc/on-modify-update-dash</code> to your Taskwarrior hooks folder (default location is <code>~/.task/hooks</code>). This updates the task widget whenever Taskwarrior tasks are added/modified.
 
-<code>cp misc/on-add-update-dash misc/on-modify-update-dash ~/.task/hooks/</code>
+<pre><code>cp misc/on-add-update-dash misc/on-modify-update-dash ~/.task/hooks/</code></pre>
 
 <h2>🔧 Configure</h2>
 
