@@ -1,6 +1,5 @@
 I use [VimWiki](https://github.com/vimwiki/vimwiki) as a second brain. All of the notes I take get stored in my wiki.
 
-I usually take notes with VimWiki like this: (PDF viewer is Zathura)
 <img src="https://user-images.githubusercontent.com/50887322/194656421-f392dce0-0c38-4b0c-aea0-8d3560262d2d.png" height="520"/>
 
 ### Backing up
