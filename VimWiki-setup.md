@@ -45,12 +45,12 @@ I have a rock/mineral collection and each rock gets its own page in my wiki. Eac
 
 
 To do something similar, create a directory to hold your template files.
-<pre><code>mkdir $HOME/Documents/Wiki/content/templates
+<pre><code>mkdir $HOME/Documents/Wiki/templates
 </code></pre>
 
-Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For this example, the directory is `$HOME/Documents/Wiki/content/geology/catalog`. 
+Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For this example, the directory where the template should be applied is `$HOME/Documents/Wiki/content/geology/catalog`. 
 <pre><code>
-autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/content/templates/template.md
+autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/templates/template.md
 </code></pre>
 
 # Extras
