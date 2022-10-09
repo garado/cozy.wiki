@@ -1,9 +1,9 @@
 I'm in the process of moving install instructions here.
 
-<b>⚠️ This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
+<b>⚠️ This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently. Support is also limited since I'm busy with school
 
 <h2>🔧 Install</h2>
-**Install dependencies**
+<b>Install dependencies</b>
 
 For Arch/Arch-based:
 
@@ -11,22 +11,21 @@ For Arch/Arch-based:
 pacman -S playerctl rofi scrot pamixer brightnessctl upower task timew ledger mpg123
 </code></pre>
 
-Clone repository
+<b>Clone repository</b>
 
 <code>git clone --recurse-submodules https://github.com/garado/cozy.git</code>
 
-(Optional) Make a backup of your old configs
+<b>(Optional) Make a backup of your old configs</b>
 
 <pre><code>cp -r ~/.config/awesome/ ~/.config/awesome.${USER}/
 cp -r ~/.config/rofi/ ~/.config/rofi.${USER}/
 cp ~/.config/picom.conf ~/.config/picom.${USER}.conf</code></pre>
 
-Copy configs
+<b>Copy configs</b>
 
 <pre><code>cd cozy && cp -r awesome/ rofi/ picom.conf ~/.config/</pre></code>
 
-Copy sample_user_variables.lua to user_variables.lua.
-Edit it how you like.
+<b>Copy sample_user_variables.lua to user_variables.lua.</b> Edit it how you like.
 
 <pre><code>cp sample_user_variables.lua user_variables.lua</pre></code>
 
