@@ -83,12 +83,13 @@ variables:
   GIT_SUBMODULE_STRATEGY: recursive
   HUGO_ENV: production
 
+# Update before_script with your theme's Github link
 default:
   before_script:
     - apk add --update --no-cache git go
     - git submodule update --init --recursive
     - hugo mod init gitlab.com/pages/hugo
-    - hugo mod get -u github.com/alex-shpak/hugo-book # UPDATE THIS WITH YOUR THEME LINK
+    - hugo mod get -u github.com/alex-shpak/hugo-book
 
 test:
   script:
