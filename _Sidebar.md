@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installing Awesome](Installing Awesome)
+* [Installing Awesome](Installing-Awesome)
 * [Habit tracking](https://github.com/garado/cozy/wiki/Habit-tracking)
 * [Finance tracking](Ledger)
 * [Notifications](Notifications)
