@@ -13,7 +13,7 @@ pacman -S playerctl rofi scrot pamixer brightnessctl upower task timew ledger mp
 
 <b>Clone repository</b>
 
-<code>git clone --recurse-submodules https://github.com/garado/cozy.git</code>
+<pre><code>git clone --recurse-submodules https://github.com/garado/cozy.git</code></pre>
 
 <b>(Optional) Make a backup of your old configs</b>
 
