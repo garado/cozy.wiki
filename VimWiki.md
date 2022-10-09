@@ -9,10 +9,13 @@ I use [Hugo](https://gohugo.io/) to automatically build a website from my notes 
 <img src=https://user-images.githubusercontent.com/50887322/194777221-1f2823fb-b9ae-4588-99f8-9fa8e1347900.jpg height="520/>
 
 ### Live rendering
-I often 
+When I'm writing notes with math formulas I like to see my changes reflected in real time.
 
 ### Backing up
 My notes are backed up to Gitlab and are automatically pushed using an hourly cronjob.
+
+### Convert to Latex
+Using `pandoc` I can convert any of my notes to Latex.
 
 # 🔧 Install
 Install instructions coming soon
