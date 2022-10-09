@@ -1,5 +1,3 @@
-I'm in the process of moving install instructions here.
-
 <b>⚠️ This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently. Support is also limited since I'm busy with school.
 
 <h2>🔧 Install</h2>
