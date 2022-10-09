@@ -13,7 +13,7 @@ Create a new Hugo site within the folder.
 hugo new site .
 </code></pre>
 
-(Optional) [Pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/).
+Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page should have instructions on how to install it. I use a custom fork of [alex-shpak's hugo-book theme](https://themes.gohugo.io/themes/hugo-book/).
 
 # Set up VimWiki
 ## Basic config
