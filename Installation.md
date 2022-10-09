@@ -1,6 +1,6 @@
 I'm in the process of moving install instructions here.
 
-<b>⚠️ NOTE: This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
+<b>⚠️ This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
 
 <h2>🔧 Install</h2>
 Install dependencies.
