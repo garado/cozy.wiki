@@ -10,4 +10,4 @@ My notes are backed up to Gitlab and are automatically pushed using an hourly cr
 I use [Hugo](https://gohugo.io/) to automatically build a website from my notes so that I can access them anywhere. Whenever I push, Gitlab CI automatically updates the website. I've access controlled the site so that it's only visible to me.
 
 ![](https://user-images.githubusercontent.com/50887322/194769273-61d85995-705f-4d61-9f60-7154d57f0e7d.png)
-![](https://user-images.githubusercontent.com/50887322/194769386-4c20a007-3954-4aaa-9245-0f4c8f98c9c0.jpg)
+![1518](https://user-images.githubusercontent.com/50887322/194769862-9bf1cd73-ba58-4e52-a3ab-714541d76f0d.jpg)
