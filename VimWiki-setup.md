@@ -73,7 +73,7 @@ git push -u origin main
 ## Gitlab CI
 This part makes it so that every time you push your content, the site automatically updates.
 
-Create the file `Wiki/.gitlab-ci.yml`, then put this in there. **Make sure you update this with your chosen theme.** 
+Create the file `Wiki/.gitlab-ci.yml`, then put this in there and push it. **Make sure you update this with your chosen theme.** 
 
 (I got this from the Internet, but I can't remember where...)
 <pre><code>image: registry.gitlab.com/pages/hugo/hugo_extended:latest
