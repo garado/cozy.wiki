@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Installing Awesome](Installing-Awesome)
-* [Notes with VimWiki](VimWiki)
+* [Notes with VimWiki + Hugo](VimWiki)
 * [Habit tracking](https://github.com/garado/cozy/wiki/Habit-tracking)
 * [Finance tracking](Ledger)
 * [Notifications](Notifications)
