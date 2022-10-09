@@ -1,7 +1,13 @@
-I use [VimWiki](https://github.com/vimwiki/vimwiki) as a second brain. All of the notes I take get stored in here.
+I use [VimWiki](https://github.com/vimwiki/vimwiki) as a second brain. All of the notes I take get stored in my wiki.
 
 I usually take notes with VimWiki like this: (PDF viewer is Zathura)
 ![Oct07::142330](https://user-images.githubusercontent.com/50887322/194656421-f392dce0-0c38-4b0c-aea0-8d3560262d2d.png)
 
-VimWiki can also export to HTML!
-![Oct07::142542](https://user-images.githubusercontent.com/50887322/194656606-11d60578-7f15-4571-8aee-93dec8d5badf.png)
+### Backing up
+My notes are backed up to Gitlab and are automatically pushed using an hourly cronjob.
+
+### Auto-generated website
+I use [Hugo](https://gohugo.io/) to automatically build a website from my notes so that I can access them anywhere. Whenever I push, Gitlab CI automatically updates the website. I've access controlled the site so that it's only visible to me.
+
+![website and vim](https://user-images.githubusercontent.com/50887322/194769273-61d85995-705f-4d61-9f60-7154d57f0e7d.png)
+![ios](https://user-images.githubusercontent.com/50887322/194769386-4c20a007-3954-4aaa-9245-0f4c8f98c9c0.jpg)
