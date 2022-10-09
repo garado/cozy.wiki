@@ -1,9 +1,8 @@
 I'm in the process of moving install instructions here.
 
-<h2>🔧 Install and configure</h2>
+<h2>🔧 Install</h2>
 <b>NOTE: This setup is incomplete and under constant development.</b> If you want to use it, be prepared to update frequently.
 
-<b>Install</b>
 Install dependencies (Arch/Arch-based)
 
 <pre><code>yay -S awesome-git gcalcli nerd-fonts-roboto-mono ttf-roboto picom-pijulius-git
@@ -33,7 +32,7 @@ Copy <code>misc/on-add-update-dash</code> and <code>misc/on-modify-update-dash</
 
 <code>cp misc/on-add-update-dash misc/on-modify-update-dash ~/.task/hooks/</code>
 
-<b>Configure</b>
+<h2>🔧 Configure</h2>
 
 Most configuration happens in <code>awesome/configuration/*</code> and <code>awesome/user_variables.lua</code>.
 
