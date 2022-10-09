@@ -16,6 +16,3 @@ My notes are backed up to Gitlab and are automatically pushed using an hourly cr
 
 ### Convert to Latex
 Using `pandoc` I can convert any of my notes to Latex.
-
-# 🔧 Install
-Install instructions coming soon
