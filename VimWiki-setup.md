@@ -18,7 +18,6 @@ hugo new site .
 ### Fancy page headers
 Auto insert a fancy header into all new wiki pages using Figlet. Put this in `.vimrc`.
 <pre><code>:function Autoheader()
-  let vault_home = "$HOME/Documents/Wiki/content"
   let fname = expand('%')
  
   " Create header
@@ -40,8 +39,19 @@ autocmd BufNewFile *.md :call Autoheader()
 </code></pre>
 
 ### Templates
-I have a rock/mineral collection and each rock gets its own page in my wiki. I want each rock page to follow a very specific template:
-<img src=https://user-images.githubusercontent.com/50887322/194779013-006b9c65-3ccf-498c-8f62-d02b5c850e76.png height="520"\>
+I have a rock/mineral collection and each rock gets its own page in my wiki. Each rock page has the same general structure and every time I make a page for a new rock, a page template like the following is automatically applied.
+
+<img src="https://user-images.githubusercontent.com/50887322/194779013-006b9c65-3ccf-498c-8f62-d02b5c850e76.png" height="400"/>
+
+
+To do something similar, create a directory to hold your template files.
+<pre><code>mkdir $HOME/Documents/Wiki/content/templates
+</code></pre>
+
+Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For this example, the directory is `$HOME/Documents/Wiki/content/geology/catalog`. 
+<pre><code>
+autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/content/templates/template.md
+</code></pre>
 
 # Extras
 Set up an alias to push changes to Gitlab.
