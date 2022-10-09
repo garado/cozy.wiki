@@ -15,4 +15,4 @@ When I'm writing notes with math formulas I like to see my changes reflected in 
 My notes are backed up to Gitlab and are automatically pushed using an hourly cronjob.
 
 ### Convert to Latex
-Using `pandoc` I can convert any of my notes to Latex.
+Using `pandoc` I can convert any of my notes to Latex. I use [this fancy template](https://github.com/Wandmalfarbe/pandoc-latex-template).
