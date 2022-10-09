@@ -68,7 +68,7 @@ To do something similar, create a directory to hold your template files.
 <pre><code>mkdir $HOME/Documents/Wiki/templates
 </code></pre>
 
-Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For this example, the directory where the template should be applied is `$HOME/Documents/Wiki/content/geology/catalog`. 
+Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For my rocks example, the directory where the template should be applied is `$HOME/Documents/Wiki/content/geology/catalog`. 
 <pre><code>autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/templates/template.md
 </code></pre>
 
