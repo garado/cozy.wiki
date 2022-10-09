@@ -15,6 +15,8 @@ hugo new site .
 
 # Set up VimWiki
 ## Basic config
+
+## Getting fancy
 ### Fancy page headers
 Auto insert a fancy header into all new wiki pages using Figlet. Put this in `.vimrc`.
 <pre><code>:function Autoheader()
@@ -49,8 +51,7 @@ To do something similar, create a directory to hold your template files.
 </code></pre>
 
 Once you've created your template file, add an autocommand to `.vimrc` to apply the template to all markdown files within your chosen directory. For this example, the directory where the template should be applied is `$HOME/Documents/Wiki/content/geology/catalog`. 
-<pre><code>
-autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/templates/template.md
+<pre><code>autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/templates/template.md
 </code></pre>
 
 # Set up Gitlab
