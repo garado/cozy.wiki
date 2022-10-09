@@ -1,5 +1,3 @@
-⚠️ **Warning: incomplete documentation**
-
 Here you will find instructions for setting up your own VimWiki + Hugo + Gitlab Pages notetaking workflow.
 
 This should also work for Github Pages with very minor differences.
@@ -21,11 +19,15 @@ Enable relative links:
 <pre><code>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
 cd $HOME/Documents/Wiki/layouts/_default/_markdown
 touch render-link.html
-echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL }}\">{{ .Text | safeHTML }}</a>" > render-link.html
+echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}</a>" > render-link.html
 </code></pre>
 
 Enable MathJax support:
-<pre><code><script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script></code></pre>
+<pre><code>mkdir -p $HOME/Documents/Wiki/layouts/partials/docs/inject
+cd $HOME/Documents/Wiki/layouts/partials/docs/inject
+touch head.html
+echo "<script type='text/javascript' src='http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML'></script>" > head.html
+</code></pre>
 
 # Set up VimWiki
 ## Basic config
