@@ -29,6 +29,8 @@ let wiki.index = '_index'
 
 let wiki.ext = '.md'
 let wiki.syntax = 'markdown'
+
+" Add to your list of VimWikis
 let g:vimwiki_list = [wiki]
 </code></pre>
 
