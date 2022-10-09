@@ -17,14 +17,14 @@ Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page 
 
 Hugo needs a few modifications to work properly with VimWiki.
 
-**Enable relative links:** put in `Wiki/layouts/_default/_markdown/render-link.html`
+Enable relative links:
 <pre><code>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
 cd $HOME/Documents/Wiki/layouts/_default/_markdown
 touch render-link.html
 echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL }}\">{{ .Text | safeHTML }}</a>" > render-link.html
 </code></pre>
 
-**For MathJax support:** put in `Wiki/layouts/partials/docs/inject/head.html`
+Enable MathJax support:
 <pre><code><script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script></code></pre>
 
 # Set up VimWiki
