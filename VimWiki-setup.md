@@ -53,6 +53,11 @@ Once you've created your template file, add an autocommand to `.vimrc` to apply 
 autocmd BufNewFile $HOME/Documents/Wiki/content/geology/catalog/*.md :read $HOME/Documents/Wiki/templates/template.md
 </code></pre>
 
+# Set up Gitlab
+## Hosting with Gitlab Pages
+
+## Gitlab CI to autoupdate website
+
 # Extras
 Set up an alias to push changes to Gitlab.
 <pre><code># 'upw' = upload wiki
