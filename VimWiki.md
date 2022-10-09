@@ -5,7 +5,7 @@ I use [VimWiki](https://github.com/vimwiki/vimwiki) as a second brain. All of th
 ### Auto-generated website
 I use [Hugo](https://gohugo.io/) to automatically build a website from my notes so that I can access them anywhere. Whenever I push, Gitlab CI automatically updates the website. I've access controlled the site so that it's only visible to me.
 
-<img src="https://user-images.githubusercontent.com/50887322/194769273-61d85995-705f-4d61-9f60-7154d57f0e7d.png" height="520"/>
+<img src=https://user-images.githubusercontent.com/50887322/194777078-429272d3-9823-4874-8e3a-6d61789c2db5.png" height="520"/>
 <img src="https://user-images.githubusercontent.com/50887322/194769888-9365190f-9c8d-4389-8f6b-bcda02c2951d.jpg" height="520"/>
 
 ### Backing up
