@@ -21,9 +21,9 @@ cd $HOME/Documents/Wiki/layouts/_default/_markdown
 touch render-link.html
 echo "< a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}</ a >" > render-link.html
 
-# When I put the above link in the wiki it keeps turning into an actual link.
+# When I put the above link in the wiki it keeps turning into an actual link, so it doesn't copy correctly.
 # I don't know how to escape it.
-# Change '< a href' to '<a href', and change '</ a >' to '</a>'.
+# Remove the spaces from '< a' and '</ a >'.
 </code></pre>
 
 Enable MathJax support:
