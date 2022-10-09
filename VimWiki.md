@@ -6,7 +6,7 @@ I use [VimWiki](https://github.com/vimwiki/vimwiki) as a second brain. All of th
 I use [Hugo](https://gohugo.io/) to automatically build a website from my notes so that I can access them anywhere. Whenever I push, Gitlab CI automatically updates the website. I've access controlled the site so that it's only visible to me.
 
 <img src=https://user-images.githubusercontent.com/50887322/194777078-429272d3-9823-4874-8e3a-6d61789c2db5.png height="520"/>
-<img src=https://user-images.githubusercontent.com/50887322/194777221-1f2823fb-b9ae-4588-99f8-9fa8e1347900.jpg height="520/>
+<img src=https://user-images.githubusercontent.com/50887322/194777221-1f2823fb-b9ae-4588-99f8-9fa8e1347900.jpg height="520"/>
 
 ### Live rendering
 When I'm writing notes with math formulas I like to see my changes reflected in real time.
