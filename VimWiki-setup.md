@@ -16,14 +16,19 @@ Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page 
 Hugo needs a few modifications to work properly with VimWiki.
 
 Enable relative links:
-<pre><code>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
+<code><pre>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
 cd $HOME/Documents/Wiki/layouts/_default/_markdown
 touch render-link.html
-echo "href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}" > render-link.html
+echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}\</a>" > render-link.html
 </code></pre>
 
-When I put the actual HTML code in the line above in this wiki page, it keeps turning into an actual link, so it doesn't copy correctly. I don't know how to escape it while also keeping it in a code block so I just removed the anchor tags. You'll have to put them in `render-link.html` yourself.
-![image](https://user-images.githubusercontent.com/50887322/194783589-8f549213-37c6-42cc-a4e9-34b9d9910a40.png)
+Enable relative image links:
+
+<code><pre>
+\<p class="md__image">
+  <img src="../{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}"{{ end }} />
+\</p>
+</code></pre>
 
 Enable MathJax support:
 <pre><code>mkdir -p $HOME/Documents/Wiki/layouts/partials/docs/inject
