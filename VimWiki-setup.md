@@ -23,11 +23,12 @@ echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ 
 </code></pre>
 
 Enable relative image links:
-
-<code><pre>
-\<p class="md__image">
-  <img src="../{{ .Destination | safeURL }}" alt="{{ .Text }}" {{ with .Title}} title="{{ . }}"{{ end }} />
-\</p>
+<code><pre>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
+cd $HOME/Documents/Wiki/layouts/_default/_markdown
+touch render-image.html
+echo "\<p class="md__image">
+  <img src=\"../{{ .Destination | safeURL }}\" alt=\"{{ .Text }}\" {{ with .Title}} title=\"{{ . }}\"{{ end }} />
+\</p>\" > render-image.html
 </code></pre>
 
 Enable MathJax support:
