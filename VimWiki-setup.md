@@ -15,23 +15,19 @@ Now go and [pick a nice theme.](https://themes.gohugo.io/themes) The theme page 
 
 Hugo needs a few modifications to work properly with VimWiki.
 
-Enable relative links:
-<code><pre>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
-cd $HOME/Documents/Wiki/layouts/_default/_markdown
-touch render-link.html
-echo "<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL \}}\">{{ .Text | safeHTML }}\</a>" > render-link.html
+**Enable relative links** - in `Wiki/layouts/_default/_markup/render-link.html`
+<code><pre>
+\<a href=\"{{ (.Page.GetPage .Destination).RelPermalink | safeURL }}\">{{ .Text | safeHTML }}\</a>
 </code></pre>
 
-Enable relative image links:
-<code><pre>mkdir -p $HOME/Documents/Wiki/layouts/_default/_markdown
-cd $HOME/Documents/Wiki/layouts/_default/_markdown
-touch render-image.html
-echo "\<p class="md__image">
-  <img src=\"../{{ .Destination | safeURL }}\" alt=\"{{ .Text }}\" {{ with .Title}} title=\"{{ . }}\"{{ end }} />
-\</p>\" > render-image.html
+**Enable relative image links** - in `Wiki/layouts/_default/_markup/render-image.html`
+<code><pre>
+\<p class="md__image">
+<img src=\"../{{ .Destination | safeURL }}\" alt=\"{{ .Text }}\" {{ with .Title}} title=\"{{ . }}\"{{ end }} />
+\</p>
 </code></pre>
 
-Enable MathJax support:
+**Enable MathJax**
 <pre><code>mkdir -p $HOME/Documents/Wiki/layouts/partials/docs/inject
 cd $HOME/Documents/Wiki/layouts/partials/docs/inject
 touch head.html
