@@ -95,14 +95,7 @@ Once you've created your template file, add an autocommand to `.vimrc` to apply 
 ## Hosting with Gitlab Pages
 You should read through the [Gitlab Pages documentation](https://docs.gitlab.com/ee/user/project/pages/) first.
 
-Create a new blank project, then push your wiki directory.
-<pre><code>cd $HOME/Documents/wiki
-git init --initial-branch=main
-git remote add origin git@gitlab.com:<your_username>/wiki.git
-git add .
-git commit -m "Initial commit"
-git push -u origin main
-</code></pre>
+Create a new blank project, then push your existing wiki directory. Gitlab should give you some code to do this.
 
 ## Gitlab CI
 This part makes it so that every time you push your content, the site automatically updates.
