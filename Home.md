@@ -1,3 +1,3 @@
-Welcome to the Cozy wiki!
+Welcome to the Cozy wiki, where there will (eventually) be install instructions and more information on how I use my config.
 
-Here you'll find more details on how I use my config and how to install it for yourself.
+This is a work-in-progress and a lot of information here is outdated.
