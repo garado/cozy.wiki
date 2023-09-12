@@ -18,19 +18,21 @@ sudo pacman -S task timew curl upower
 git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awesome
 ```
 
-# Configuration
-Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
+# Setup
+Cozy is integrated with a lot of different external tools. Here's how to set them up.
+
+## Google Calendar (gcalcli)
+Follow the instructions to get your own [gcalcli API token](https://github.com/insanum/gcalcli#howto).
+
+The authorization expires every ~2 weeks and you will need to re-login to your Google account when that happens. Cozy/gcalcli will open a browser with the reauth stuff automatically when that time comes. (If it doesn't open, try refreshing the calendar tab again.)
 
 ## Taskwarrior
-TODO
+Cozy is built specifically for my Taskwarrior workflow: tags are treated as broader categories and projects are treated as subcategories, and only one task can be active (started) at a time.
 
-## Timewarrior
-TODO
+Install the following hooks by placing them in the `hooks/` directory of your Taskwarrior data directory, and don't forget to `chmod +x` them. (TODO: put in the hooks lol)
 
-## Google Calendar
-TODO
-
-## Ledger
+# Extra configuration
+Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
 ## Theme switch integrations
 TODO
