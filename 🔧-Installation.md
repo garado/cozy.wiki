@@ -21,6 +21,15 @@ git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awes
 # Configuration
 Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
+## Taskwarrior
+TODO
+
+## Timewarrior
+TODO
+
+## Google Calendar
+TODO
+
 ## Theme switch integrations
 TODO
 
