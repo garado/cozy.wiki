@@ -8,7 +8,6 @@ cp -r ~/.config/awesome ~/.config/awesome.bak
 
 **Dependencies**
 ```
-# Basics
 yay -S awesome-luajit-git luajit picom-ftlabs-git gcalcli
 sudo pacman -S task timew curl upower
 ```
@@ -27,7 +26,10 @@ Follow the instructions to get your own [gcalcli API token](https://github.com/i
 The authorization expires every ~2 weeks and you will need to re-login to your Google account when that happens. Cozy/gcalcli will open a browser with the reauth stuff automatically when that time comes. (If it doesn't open, try refreshing the calendar tab again.)
 
 ## Taskwarrior
-Cozy is built specifically for my Taskwarrior workflow: tags are treated as broader categories and projects are treated as subcategories, and only one task can be active (started) at a time.
+Cozy is built specifically for my Taskwarrior workflow:
+* tags are treated as broader categories and projects are treated as subcategories
+* a task can be assigned to only one tag and only one project
+* only one task can be active (started) at a time.
 
 Install the following hooks by placing them in the `hooks/` directory of your Taskwarrior data directory, and don't forget to `chmod +x` them. (TODO: put in the hooks lol)
 
