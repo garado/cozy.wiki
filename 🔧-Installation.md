@@ -30,6 +30,8 @@ TODO
 ## Google Calendar
 TODO
 
+## Ledger
+
 ## Theme switch integrations
 TODO
 
