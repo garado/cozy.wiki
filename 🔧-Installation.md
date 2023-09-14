@@ -1,6 +1,8 @@
 # Installation
 ⚠️ Instructions still in progress. ⚠️
 
+Tested on a fresh Arch install.
+
 **(Optional) Back up your old config**
 ```
 cp -r ~/.config/awesome ~/.config/awesome.bak
