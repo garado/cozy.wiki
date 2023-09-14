@@ -15,6 +15,8 @@ sudo pacman -S task timew curl upower
 **Clone**
 ```
 git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awesome
+cd ~/.config/awesome
+cp cozyconf/init.lua.sample cozyconf/init.lua
 ```
 
 # Setup
