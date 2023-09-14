@@ -1,7 +1,7 @@
 # Installation
 ⚠️ Instructions still in progress. ⚠️
 
-Tested on a fresh Arch install.
+Tested on a fresh Arch install. Let me know if there are issues.
 
 **(Optional) Back up your old config**
 ```
