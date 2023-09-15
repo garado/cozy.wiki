@@ -80,15 +80,15 @@ chmod +x YOUR_TASK_DATA_PATH/hooks/*timewarrior
 <summary><h1>🔧 Personalization</h1></summary>
 Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
+## Control center quick actions
+**TODO**
+Configurable within `cozyconf/actions.lua` after line ~83.
+
+There are two types of quick action buttons you can add - stateless and stateful.
+
 ## Theme switch integrations
 **TODO**
 Configurable within `theme/integration.lua`.
-
-## Control center quick actions
-**TODO**
-Configurable within `cozyconf/actions.lua`.
-
-There are two types of quick actions you can add - stateless and stateful. There are examples of both in the default actions file.
 
 ## Creating your own theme
 **TODO**
