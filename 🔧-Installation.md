@@ -62,13 +62,18 @@ If that doesn't work for you, you might not find much use for the dashboard task
 
 1. Install the necessary hooks by placing them in the `hooks/` directory of your Taskwarrior data directory. With these hooks, every time a task is added/modified outside of Cozy, the dashboard will detect it and update accordingly.
 ```sh
-cp ~/.config/awesome/extras/taskwarrior_hooks/*cozy /path/to/task/data/
-chmod +x /path/to/task/data/*cozy
+cp ~/.config/awesome/extras/taskwarrior_hooks/*cozy YOUR_TASK_DATA_PATH/Hooks
+chmod +x YOUR_TASK_DATA_PATH/hooks/*cozy
 ```
 
 ## Timewarrior
-TODO
+I use Timewarrior to track time spent on Taskwarrior tasks.
 
+1. Install this hook by placing it in the `hooks/` directory of your Taskwarrior data directory. With this, every time a task is started/stopped, the dashboard will detect it and update accordingly. The hook also conveniently updates the Timewarrior session with task data.
+```sh
+cp ~/.config/awesome/extras/taskwarrior_hooks/*timewarrior YOUR_TASK_DATA_PATH/hooks
+chmod +x YOUR_TASK_DATA_PATH/hooks/*timewarrior
+```
 </details>
 
 <details>
