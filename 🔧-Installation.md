@@ -1,29 +1,30 @@
-# Installation
+<details>
+<summary><h1>🛠️ Installation</h1></summary>
+
 ⚠️ Instructions still in progress. ⚠️
 
-**(Optional) Back up your old config**
-```
+```sh
+# (Optional) Back up your old config
 mv ~/.config/awesome ~/.config/awesome.backup
-```
 
-**Dependencies**
-```
+# Install dependencies
 yay -S awesome-luajit-git luajit picom-ftlabs-git gcalcli
 sudo pacman -S task timew curl upower ledger
-```
 
-**Clone**
-```
+# Clone
 git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awesome
 cd ~/.config/awesome
 cp cozyconf/default.lua cozyconf/init.lua
 ```
 
-# Setup
+</details>
+
+<details>
+<summary><h1>🧰 Setup</h1></summary>
 Cozy is integrated with a lot of different external tools. Here's how to set them up.
 
 ## Google Calendar (gcalcli)
-Follow the instructions to get your own [gcalcli API token](https://github.com/insanum/gcalcli#howto).
+Follow the instructions to get your own <a href="https://github.com/insanum/gcalcli#howto" target="_blank">gcalcli API token</a>.
 
 The authorization expires every ~2 weeks and you will need to re-login to your Google account when that happens. Cozy/gcalcli will open a browser with the reauth stuff automatically when that time comes. (If it doesn't open, try refreshing the calendar tab again.)
 
@@ -35,7 +36,10 @@ Cozy is built specifically for my Taskwarrior workflow:
 
 Install the following hooks by placing them in the `hooks/` directory of your Taskwarrior data directory, and don't forget to `chmod +x` them. (TODO: put in the hooks lol)
 
-# Extra configuration
+</details>
+
+<details>
+<summary><h1>🔧 Personalization</h1></summary>
 Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
 ## Theme switch integrations
@@ -48,3 +52,4 @@ There are two types of quick actions you can add - stateless and stateful. There
 
 ## Creating your own theme
 Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, just restart Awesome and it should show up in the theme switcher.
+</details>
