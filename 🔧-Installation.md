@@ -1,7 +1,9 @@
+⚠️ Instructions still in progress. ⚠️
+
 <details>
 <summary><h1>🛠️ Installation</h1></summary>
 
-⚠️ Instructions still in progress. ⚠️
+These instructions are written for Arch.
 
 ```sh
 # (Optional) Back up your old config
@@ -24,17 +26,48 @@ cp cozyconf/default.lua cozyconf/init.lua
 Cozy is integrated with a lot of different external tools. Here's how to set them up.
 
 ## Google Calendar (gcalcli)
-Follow the instructions to get your own <a href="https://github.com/insanum/gcalcli#howto" target="_blank">gcalcli API token</a>.
+1. Follow the instructions to [set up gcalcli](https://github.com/insanum/gcalcli#login-information).
+2. Refresh the calendar by going to the calendar tab and either pressing <kbd>r</kbd> or the Refresh button.
 
-The authorization expires every ~2 weeks and you will need to re-login to your Google account when that happens. Cozy/gcalcli will open a browser with the reauth stuff automatically when that time comes. (If it doesn't open, try refreshing the calendar tab again.)
+The authorization for gcalcli expires every ~2 weeks and you will need to re-login to your Google account when that happens. gcalcli will conveniently open a browser with the reauth stuff automatically when that time comes. (If it doesn't open, try refreshing the calendar tab again.)
+
+## Habit tracking (Pixela)
+[Pixela](https://pixe.la/) is a habit tracker that works entirely through API calls.
+
+1. Follow the [official setup instructions](https://pixe.la/#section-howtouse) to create your account and set up your habits.
+
+2. Cozy needs your username and user token to perform the API calls. They go in `cozyconf/pixela.lua`.
+
+```sh
+echo -e "return {\n  name  = "YOUR-USER-NAME",\n  token = "YOUR-USER-TOKEN",\n}" > ~/.config/awesome/cozyconf/pixela.lua
+```
+
+3. Update `cozyconf/init.lua` with your habits (graph IDs).
+
+4. Restart Awesome.
+
+**Note:** API calls will fail 25% of the time if you're not a Pixela patron. Cozy *should* give an error message when this happens - you can just try the action again.
+
+## OpenWeather
+1. Obtain an [OpenWeather API key](https://openweathermap.org/).
+2. Put your API key in `cozyconf/init.lua` along with your latitude, longitude, and preferred units.
+3. Restart Awesome.
 
 ## Taskwarrior
-Cozy is built specifically for my Taskwarrior workflow:
-* tags are treated as broader categories and projects are treated as subcategories
+**Disclaimer:** Cozy is built specifically for the way I use Taskwarrior:
+* tags are treated as categories and projects are treated as subcategories
 * a task can be assigned to only one tag and only one project
-* only one task can be active (started) at a time.
 
-Install the following hooks by placing them in the `hooks/` directory of your Taskwarrior data directory, and don't forget to `chmod +x` them. (TODO: put in the hooks lol)
+If that doesn't work for you, you might not find much use for the dashboard task tab (you can disable the tab in cozyconf). The hooks below and the schedule widget showing upcoming due dates should still be useful though.
+
+1. Install the necessary hooks by placing them in the `hooks/` directory of your Taskwarrior data directory. With these hooks, every time a task is added/modified outside of Cozy, the dashboard will detect it and update accordingly.
+```sh
+cp ~/.config/awesome/extras/taskwarrior_hooks/*cozy /path/to/task/data/
+chmod +x /path/to/task/data/*cozy
+```
+
+## Timewarrior
+TODO
 
 </details>
 
@@ -43,13 +76,16 @@ Install the following hooks by placing them in the `hooks/` directory of your Ta
 Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
 ## Theme switch integrations
-TODO
+**TODO**
+Configurable within `theme/integration.lua`.
 
 ## Control center quick actions
-Configure this in `cozyconf/actions.lua`.
+**TODO**
+Configurable within `cozyconf/actions.lua`.
 
 There are two types of quick actions you can add - stateless and stateful. There are examples of both in the default actions file.
 
 ## Creating your own theme
-Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, just restart Awesome and it should show up in the theme switcher.
+**TODO**
+Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, restart Awesome and it should show up in the theme switcher.
 </details>
