@@ -9,7 +9,7 @@ mv ~/.config/awesome ~/.config/awesome.backup
 **Dependencies**
 ```
 yay -S awesome-luajit-git luajit picom-ftlabs-git gcalcli
-sudo pacman -S task timew curl upower
+sudo pacman -S task timew curl upower ledger
 ```
 
 **Clone**
