@@ -62,7 +62,7 @@ If that doesn't work for you, you might not find much use for the dashboard task
 
 1. Install the necessary hooks by placing them in the `hooks/` directory of your Taskwarrior data directory. With these hooks, every time a task is added/modified outside of Cozy, the dashboard will detect it and update accordingly.
 ```sh
-cp ~/.config/awesome/extras/taskwarrior_hooks/*cozy YOUR_TASK_DATA_PATH/Hooks
+cp ~/.config/awesome/extras/taskwarrior_hooks/*cozy YOUR_TASK_DATA_PATH/hooks
 chmod +x YOUR_TASK_DATA_PATH/hooks/*cozy
 ```
 
