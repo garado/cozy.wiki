@@ -10,9 +10,11 @@ These instructions are written for Arch.
 mv ~/.config/awesome ~/.config/awesome.backup
 
 # Install dependencies
-# luajit optional - you should be able to use awesome-git 
-# instead - but i think it runs noticeably faster with luajit
-yay -S awesome-luajit-git luajit picom-ftlabs-git gcalcli
+# Luajit optional. you should be able to use awesome-git 
+# instead - but I think it runs noticeably faster with luajit
+yay -S awesome-luajit-git luajit 
+
+yay -S picom-ftlabs-git gcalcli
 sudo pacman -S task timew curl upower ledger
 
 # Clone
