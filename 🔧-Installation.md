@@ -14,6 +14,9 @@ mv ~/.config/awesome ~/.config/awesome.backup
 # instead - but I think it runs noticeably faster with luajit
 yay -S awesome-luajit-git luajit 
 
+# You also need NerdFonts. Use whichever one you prefer.
+# The font used in Cozy is configured in cozyconf/init.lua.
+
 yay -S picom-ftlabs-git gcalcli
 sudo pacman -S task timew curl upower ledger
 
