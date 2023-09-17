@@ -12,9 +12,9 @@ mv ~/.config/awesome ~/.config/awesome.backup
 # Install dependencies
 # Luajit optional. you should be able to use awesome-git 
 # instead - but I think it runs noticeably faster with luajit
-yay -S awesome-luajit-git luajit 
+# yay -S awesome-luajit-git luajit 
 
-yay -S picom-ftlabs-git gcalcli
+yay -S picom-ftlabs-git gcalcli nerd-fonts-inter
 sudo pacman -S task timew curl upower ledger
 
 # Clone
@@ -22,9 +22,6 @@ git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awes
 cd ~/.config/awesome
 cp cozyconf/default.lua cozyconf/init.lua
 ```
-
-You also need a NerdFont for icons. You can use whichever one you prefer.
-Th font that Cozy uses is configured in `cozyconf/init.lua`.
 
 </details>
 
