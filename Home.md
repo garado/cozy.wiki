@@ -99,36 +99,15 @@ return {
 
 Then you'll need to edit the colorscheme files (`theme/colorschemes/COLORSCHEME_NAME/COLORSCHEME_STYLE.lua`) and provide the arguments for that function.
 
-```lua
--- theme/colorschemes/nord/dark.lua
-return {
-  type = "dark",
-  wall = path .. "wallpaper",
-  accent_image = path .. "accent_image",
-
-  primary = {
-    base = "#5e81ac",
-  },
-
-  -- other theme specifying stuff...
-
-  -- you add this part
-  integrations = {
-    kitty = "Nord",
-    nvim  = "nord",
-  }
-}
-
--- theme/colorschemes/nord/dark.lua
-return {
-  integrations = {
-    kitty = "Nord",
-    nvim  = "nord",
-  }
+``` lua
+-- somewhere in theme/colorschemes/nord/dark.lua
+integrations = {
+  kitty = "Nord",
+  nvim  = "nord",
 }
 ```
 
-So the command that runs is `kitty +kitten themes --reload-in=all nord`.
+So the command that runs for the Nord Dark theme would be `kitty +kitten themes --reload-in=all nord`.
 
 ## Creating your own theme
 Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, restart Awesome and it should show up in the theme switcher.
