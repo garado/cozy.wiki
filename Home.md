@@ -85,10 +85,32 @@ Configurable within `cozyconf/actions.lua` after line ~83.
 There are two types of quick action buttons you can add - stateless and stateful.
 
 ## Theme switch integrations
-**TODO**
-Configurable within `theme/integration.lua`.
+You'll need to write functions that run the commands to switch themes for other applications. These functions go in `cozyconf/integrations.lua`. This is an example that works for Kitty.
+
+```lua
+-- cozyconf/integrations.lua
+return {
+  kitty = function(args)
+    local cmd = "kitty +kitten themes --reload-in=all " .. args
+    awful.spawn.easy_async_with_shell(cmd, function() end)
+  end,
+}
+```
+
+Then you'll need to edit the colorscheme files (`theme/colorschemes/COLORSCHEME_NAME/COLORSCHEME_STYLE.lua`) and provide the arguments for that function.
+
+```lua
+-- theme/colorschemes/nord/dark.lua
+return {
+  integrations = {
+    kitty = "Nord",
+    nvim  = "nord",
+  }
+}
+```
+
+So the command that runs is `kitty +kitten themes --reload-in=all nord`.
 
 ## Creating your own theme
-**TODO**
 Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, restart Awesome and it should show up in the theme switcher.
 </details>
