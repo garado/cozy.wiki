@@ -102,6 +102,25 @@ Then you'll need to edit the colorscheme files (`theme/colorschemes/COLORSCHEME_
 ```lua
 -- theme/colorschemes/nord/dark.lua
 return {
+  type = "dark",
+  wall = path .. "wallpaper",
+  accent_image = path .. "accent_image",
+
+  primary = {
+    base = "#5e81ac",
+  },
+
+  -- other theme specifying stuff...
+
+  -- you add this part
+  integrations = {
+    kitty = "Nord",
+    nvim  = "nord",
+  }
+}
+
+-- theme/colorschemes/nord/dark.lua
+return {
   integrations = {
     kitty = "Nord",
     nvim  = "nord",
