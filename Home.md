@@ -14,7 +14,7 @@ mv ~/.config/awesome ~/.config/awesome.backup
 # yay -S awesome-luajit-git luajit 
 
 yay -S picom-ftlabs-git gcalcli nerd-fonts-inter
-sudo pacman -S task timew curl upower ledger
+sudo pacman -S task timew curl upower ledger playerctl
 
 # Clone
 git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awesome
