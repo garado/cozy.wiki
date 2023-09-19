@@ -19,7 +19,7 @@ sudo pacman -S task timew curl upower ledger
 # Clone
 git clone --recurse-submodules https://github.com/garado/cozy.git ~/.config/awesome
 cd ~/.config/awesome
-cp cozyconf/default.lua cozyconf/init.lua
+cp extras/default_cozyconf.lua cozyconf/init.lua
 ```
 
 <h1>🧰 Setup</h1>
