@@ -1,4 +1,5 @@
-⚠️ Instructions still in progress. ⚠️
+<h1>⚠️ Before you begin
+This config is for my personal use. I've done my best to make it accessible and usable for others but 
 
 <h1>🛠️ Installation</h1>
 
