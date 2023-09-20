@@ -1,49 +1,15 @@
 # File structure
 
 ```
-
+├── backend
+│   ├── cozy    // manage state of cozy's popups
+│   └── system  // interfacing with other apps (taskw, timew, gcalcli, etc.)
+├── cozyconf    // user configuration
+├── extras      // stuff that didn't fit anywhere else - picom configs, Taskw hooks, etc
+├── frontend    // creating and defining UIs
+├── modules     // code written by other people that I'm importing
+├── sysconf     // window management setttings (restructuring this soon)
+├── theme       // everything to do with theming (palette generation, colorschemes, etc)
+├── utils       // helper functions and scripts
+└── wibox       // override default wibox code (for hot reloading theme)
 ```
-
-> /
-
-Root folder containing `rc.lua`.
-
-> /cozyconf
-
-User's custom configuration.
-
-> /frontend
-
-Code for defining all UIs.
-
-> /backend/cozy
-
-Code for managing the state of all of Cozy's popups.
-
-> /backend/system
-
-Functions for interfacing with other programs on your system like gcalcli, Taskwarrior, etc.
-
-> /modules
-
-Git submodules and in general code written by other people to be imported into this project.
-
-> /sysconf
-
-Window management settings.
-
-> /theme
-
-Everything related to theming, including palette generation and colorscheme definitions.
-
-> /utils
-
-Helper functions/scripts.
-
-> /wibox
-
-Overriding default wibox behavior (mainly for hot reloading the theme).
-
-> /extras
-
-Stuff that didn't quite fit anywhere else, like Picom configurations, Taskwarrior hooks, and the default cozyconf.
