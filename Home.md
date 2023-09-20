@@ -97,9 +97,11 @@ create_stateless_qa({
 ```
 
 ### Stateful
+Here's an example from my config.
 ```lua
+create_stateful_qa({
   name = "Redshift",
-  icon = "",
+  icon = "", -- Nerd Font icon
 
   -- Sets the initial state for the quick action.
   init = function(qa)
@@ -122,6 +124,7 @@ create_stateless_qa({
     local cmd = "pkill redshift"
     awful.spawn.easy_async_with_shell(cmd, function() end)
   end,
+})
 ```
 
 ## Theme switch integrations
