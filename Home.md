@@ -1,5 +1,6 @@
 <h1>⚠️ Before you begin</h1>
-This config is for my personal use. I've done my best to make it accessible and usable for others but there's bound to be bugs here and there. If you find any issues with it, please open an issue and I'll take a look. If you have any suggestions, please also open an issue.
+
+This config is for my personal use. I've done my best to make it usable for others but there's bound to be bugs here and there. If you find any issues with it, please open an issue and I'll take a look. If you have any suggestions, you can also open an issue.
 
 Hope you enjoy the config!
 
