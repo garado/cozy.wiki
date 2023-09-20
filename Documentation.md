@@ -9,9 +9,9 @@ User configuration.
 
 Code for defining UIs.
 
-> /backend
+> /backend/cozy
 
-... backend.
+Code fo
 
 > /modules
 
