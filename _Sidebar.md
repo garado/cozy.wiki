@@ -1,1 +1,2 @@
-* [Home](Home)
+* [Installation and setup](Home)
+* [Documentation](Documentation)
