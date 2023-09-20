@@ -4,7 +4,7 @@ This config is for my personal use. I've done my best to make it usable for othe
 
 If you have any suggestions or feature requests, you can also open an issue.
 
-Hope you enjoy the config!
+I hope you enjoy the config as I've really enjoyed making it!
 
 <h1>🛠️ Installation</h1>
 
