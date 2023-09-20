@@ -82,7 +82,7 @@ Most configuration options are self-explanatory and located within `cozyconf/ini
 
 ## Control center quick actions
 **TODO**
-Configurable within `cozyconf/actions.lua` after line ~83.
+Configurable within `cozyconf/actions.lua`.
 
 There are two types of quick action buttons you can add - stateless and stateful.
 
