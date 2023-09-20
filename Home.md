@@ -153,4 +153,3 @@ So the command that runs for the Nord Dark theme would be `kitty +kitten themes 
 
 ## Creating your own theme
 Custom themes go in their own folder in `themes/colorschemes`. Look at the existing themes for implementation examples. After adding your theme, restart Awesome and it should show up in the theme switcher.
-</details>
