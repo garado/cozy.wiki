@@ -69,7 +69,9 @@ chmod +x YOUR_TASK_DATA_PATH/hooks/*cozy
 ## Timewarrior
 I use Timewarrior to track time spent on Taskwarrior tasks.
 
-1. Install this hook by placing it in the `hooks/` directory of your Taskwarrior data directory. With this, every time a task is started/stopped, the dashboard will detect it and update accordingly. The hook also conveniently updates the Timewarrior session with task data.
+1. If you haven't used Timewarrior before, create a Timewarrior data directory by running `timew`.
+
+2. Install this hook by placing it in the `hooks/` directory of your Taskwarrior data directory. With this, every time a task is started/stopped, the dashboard will detect it and update accordingly. The hook also conveniently updates the Timewarrior session with task data.
 ```sh
 cp ~/.config/awesome/extras/taskwarrior_hooks/*timewarrior YOUR_TASK_DATA_PATH/hooks
 chmod +x YOUR_TASK_DATA_PATH/hooks/*timewarrior
