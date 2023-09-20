@@ -81,10 +81,48 @@ chmod +x YOUR_TASK_DATA_PATH/hooks/*timewarrior
 Most configuration options are self-explanatory and located within `cozyconf/init.lua`.
 
 ## Control center quick actions
-**TODO**
 Configurable within `cozyconf/actions.lua`.
 
 There are two types of quick action buttons you can add - stateless and stateful.
+
+### Stateless
+```lua
+create_stateless_qa({
+  name = "Quick action name",
+  icon = "", -- Nerd Font icon
+  on_press = function()
+    -- your stuff goes here
+  end,
+})
+```
+
+### Stateful
+```lua
+  name = "Redshift",
+  icon = "",
+
+  -- Sets the initial state for the quick action.
+  init = function(qa)
+    -- Search for an active Redshift instance.
+    local cmd = "ps -e | grep redshift"
+    awful.spawn.easy_async_with_shell(cmd, function(stdout)
+      -- True if QA should be active, false otherwise.
+      qa:setstate(stdout ~= "")
+    end)
+  end,
+
+  -- This function runs when you turn on the quick action.
+  activate = function()
+    local cmd = "redshift"
+    awful.spawn.easy_async_with_shell(cmd, function() end)
+  end,
+
+  -- This function runs when you turn off the quick action.
+  deactivate = function()
+    local cmd = "pkill redshift"
+    awful.spawn.easy_async_with_shell(cmd, function() end)
+  end,
+```
 
 ## Theme switch integrations
 You'll need to write functions that run the commands to switch themes for other applications. These functions go in `cozyconf/integrations.lua`. This is an example that works for Kitty.
