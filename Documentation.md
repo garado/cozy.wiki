@@ -1,4 +1,5 @@
 # File structure
+
 > /
 
 Root folder containing `rc.lua`.
