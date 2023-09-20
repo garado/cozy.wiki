@@ -146,7 +146,6 @@ Then you'll need to edit the colorscheme files (`theme/colorschemes/COLORSCHEME_
 -- somewhere in theme/colorschemes/nord/dark.lua
 integrations = {
   kitty = "Nord",
-  nvim  = "nord",
 }
 ```
 
