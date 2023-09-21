@@ -19,7 +19,7 @@ mv ~/.config/awesome ~/.config/awesome.backup
 # instead - but I think it runs noticeably faster with luajit
 # yay -S awesome-luajit-git luajit 
 
-yay -S picom-ftlabs-git gcalcli nerd-fonts-inter
+yay -S awesome-git picom-ftlabs-git gcalcli nerd-fonts-inter
 sudo pacman -S task timew curl upower ledger playerctl
 
 # Clone
