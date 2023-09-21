@@ -1,6 +1,6 @@
 <h1>⚠️ Before you begin</h1>
 
-This config is for my personal use. I've done my best to make it usable for others but there's bound to be bugs here and there. If you find any issues with it, please open an issue and I'll take a look as soon as I can.
+This config is for my personal use. I've done my best to make it usable for others but there's bound to be bugs here and there. If you find any, please open an issue and I'll take a look as soon as I can.
 
 If you have any suggestions or feature requests, you can also open an issue.
 
